@@ -4,6 +4,20 @@
 
 Tables of the options of `mompy peek`, `poke` and friends, one page per kind of record. They are generated from the field table, so they match the program.
 
+## Look something up
+
+| I want to know... | Where |
+| --- | --- |
+| The 24 global enchantments (`globals.<name>`) | [Wizard#elements-of-globals](Wizard#elements-of-globals) |
+| The 18 retorts (`retorts.<name>`) | [Wizard#elements-of-retorts](Wizard#elements-of-retorts) |
+| Spellbooks per realm (`books.<realm>`) | [Wizard#elements-of-books](Wizard#elements-of-books) |
+| Spells: what `spells.<spell name>` takes (known, unknown...) | [Wizard#elements-of-spells](Wizard#elements-of-spells) |
+| Relations and treaties with each wizard | [Wizard#elements-of-relations](Wizard#elements-of-relations) |
+| The 32 unit enchantments (`unit cast mass.<name>`) | [Unit-enchantments](Unit-enchantments) |
+| Weapon grades (`unit weapons <grade>`) | [Unit-enchantments#weapon-grades](Unit-enchantments#weapon-grades) |
+
+## All the pages
+
 | Page | Records |
 | --- | --- |
 | [Wizard](Wizard) | 5 |
